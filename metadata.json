@@ -1,0 +1,6 @@
+{
+  "name": "FROST & BREW",
+  "description": "FROST & BREW — A premium, realistic 3D winter coffee shop experience featuring a rigged 3D snowman, interactive coffee delivery, snowfall controls, and handcrafted winter brews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Poppins', system-ui, -apple-system, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --winter-night: #1f2a3e;
+    --winter-surface: #28364f;
+    --winter-card: #243249;
+    --snow-white: #f8fbff;
+    --frost-muted: #cce0f5;
+    --pastel-pink: #f4a6c1;
+    --pastel-lavender: #c9b6f2;
+    --pastel-sky: #9ad1f5;
+    --pastel-mint: #a2e0ce;
+    --festive-red: #c42b2b;
+    --festive-red-hover: #d83737;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #1f2a3e;
+    color: #f8fbff;
+    overflow-x: hidden;
+  }
+
+  button,
+  input,
+  select {
+    font-family: var(--font-sans);
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes subtleSteamRise {
+  0% {
+    transform: translateY(0) scale(0.9);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-28px) scale(1.3);
+    opacity: 0;
+  }
+}
+
+@keyframes curtainSway {
+  0%, 100% {
+    transform: skewX(0deg) translateX(0);
+  }
+  50% {
+    transform: skewX(1.2deg) translateX(3px);
+  }
+}
+
+@keyframes pastelGlowPulse {
+  0%, 100% {
+    opacity: 0.34;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.56;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes scrollIndicatorBob {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 1;
+  }
+}
+
+.animate-steam-1 {
+  animation: subtleSteamRise 3.2s ease-out infinite;
+}
+
+.animate-steam-2 {
+  animation: subtleSteamRise 3.6s ease-out 1.1s infinite;
+}
+
+.animate-curtain {
+  animation: curtainSway 7s ease-in-out infinite;
+}
+
+.animate-hearth-warm {
+  animation: pastelGlowPulse 3.8s ease-in-out infinite;
+}
+
+.animate-scroll-bob {
+  animation: scrollIndicatorBob 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-steam-1,
+  .animate-steam-2,
+  .animate-curtain,
+  .animate-hearth-warm,
+  .animate-scroll-bob {
+    animation: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2a3e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #486082;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f4a6c1;
+}
