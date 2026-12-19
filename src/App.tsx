@@ -294,7 +294,7 @@ export default function App() {
             transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
             className="max-w-xl pt-8 pointer-events-auto"
           >
-            <p className="text-xs sm:text-sm font-medium tracking-[0.2em] uppercase text-[#f4a6c1]">
+            <p className="text-xs sm:text-sm font-medium tracking-[0.2em] uppercase text-[#FFFFFF]">
               A Magical Winter Escape · Café, River &amp; Ice Rink
             </p>
             <h1 className="font-serif-display mt-3 text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12] tracking-tight text-[#FFFFFF]">
@@ -320,12 +320,6 @@ export default function App() {
                 Order Your Coffee
               </button>
             </div>
-
-            <p className="mt-5 text-xs text-[#E4EFFB]">
-              Keyboard: <span className="text-[#9ad1f5] font-medium">1–6</span> switch views ·{' '}
-              <span className="text-[#f4a6c1] font-medium">V</span> Aerial / Ground ·{' '}
-              <span className="text-[#a2e0ce] font-medium">WASD / Arrows</span> pan around village.
-            </p>
           </motion.div>
         </div>
 
