@@ -15,27 +15,23 @@ interface JourneyChapter {
 const CHAPTERS: JourneyChapter[] = [
   {
     index: 0,
-    title: '01. Welcome to Our Cozy Coffee Corner',
-    caption:
-      'Take a peek through the beautiful café window into a dreamy pastel coffee kitchen. Discover a warm, inviting coffee corner filled with coffee beans, elegant mugs, brewing equipment, and charming café details.',
+    title: '01. Welcome to Our Café',
+    caption: 'A cozy pastel kitchen filled with coffee essentials, cute mugs, and warm café vibes.',
   },
   {
     index: 1,
-    title: '02. Freshly Ground Coffee & Espresso',
-    caption:
-      'Watch our little barista grind freshly roasted coffee beans and prepare a rich, aromatic espresso using the beautiful pastel-blue coffee machine. Experience the satisfying art of fresh coffee brewing.',
+    title: '02. Freshly Brewed Espresso',
+    caption: 'Watch fresh coffee beans being ground and rich espresso prepared.',
   },
   {
     index: 2,
-    title: '03. Steamed Milk & Beautiful Latte Art',
-    caption:
-      'The coffee magic continues as silky milk is steamed and gently poured into freshly brewed espresso. Watch beautiful latte art take shape, creating the perfect cup of coffee.',
+    title: '03. Milk & Latte Art',
+    caption: 'Enjoy silky steamed milk and beautiful latte art.',
   },
   {
     index: 3,
-    title: '04. Your Perfect Cup Is Ready!',
-    caption:
-      'A freshly prepared, steaming cup of coffee is ready at the café window counter. Enjoy the beautiful coffee presentation with the dreamy pastel winter village glowing in the background.',
+    title: '04. Your Coffee Is Ready!',
+    caption: 'A steaming cup of freshly brewed coffee, served against a beautiful pastel winter village backdrop.',
   },
 ];
 
@@ -327,10 +323,8 @@ export const SnowmanBaristaJourney: React.FC = () => {
           A Little Coffee Magic in Every Cup.
         </h2>
         <p className="mt-4 text-sm sm:text-base leading-relaxed text-[#C6D7E8]">
-          Step into a charming pastel café where the art of coffee comes to life. Behind the frosted café window, our
-          adorable snowman barista, dressed in a bright red apron with &ldquo;Barista&rdquo; written in white, prepares
-          freshly brewed coffee in a cozy mint-and-blush kitchen. From freshly ground beans to silky steamed milk and
-          beautiful latte art, every cup is made with a little winter magic.
+          Step into our cozy pastel café, where our adorable snowman barista in a red &ldquo;Barista&rdquo; apron
+          creates coffee magic in a charming mint-and-blush kitchen.
         </p>
 
         <div className="mt-7 space-y-2.5">
@@ -361,7 +355,7 @@ export const SnowmanBaristaJourney: React.FC = () => {
         </div>
 
         <p className="mt-5 text-xs sm:text-sm font-semibold text-[#f4f8ff]">
-          A cozy little café, freshly brewed coffee, and a touch of winter magic in every sip.
+          Fresh Coffee, Cozy Moments &amp; A Little Winter Magic.
         </p>
       </div>
 
